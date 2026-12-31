@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="./PlumBrief-Logo.png" />
+  <title>PlumBrief — Research · Partnerships · Automation</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,sans-serif;background:#FAF9F7;color:#1E1B24;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+    header{position:sticky;top:0;background:rgba(250,249,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid #E7E5E4;z-index:20}
+    .nav{height:64px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+    .brand img{width:32px;height:32px;border-radius:8px;border:1px solid #E7E5E4;background:#fff}
+    .links{display:flex;align-items:center;gap:22px;font-size:14px;color:#57534E;font-weight:500}
+    .links a:hover{color:#4A1D4B}
+    .btn{display:inline-block;padding:10px 18px;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;border:1px solid transparent}
+    .btn-primary{background:#4A1D4B;color:#fff}.btn-primary:hover{background:#39153A}
+    .btn-outline{background:#fff;border-color:#D6D3D1;color:#1E1B24}.btn-outline:hover{border-color:#4A1D4B;color:#4A1D4B}
+    .hero{padding:72px 0 56px}
+    .tag{display:inline-block;padding:5px 12px;border-radius:999px;background:#F4EDF5;color:#4A1D4B;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:20px}
+    h1{font-size:clamp(30px,5vw,46px);line-height:1.15;letter-spacing:-.02em;max-width:740px}
+    .lead{margin-top:18px;font-size:17px;color:#57534E;max-width:680px}
+    .actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+    .verify{margin-top:42px;padding:18px 20px;border-radius:16px;background:#fff;border:1px solid #E7E5E4;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+    .verify-left{display:flex;align-items:flex-start;gap:12px;max-width:680px}
+    .check{width:34px;height:34px;border-radius:50%;background:#F4EDF5;color:#4A1D4B;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#4A1D4B;font-weight:600}
+    section.band{padding:64px 0;border-top:1px solid #E7E5E4}
+    section.white{background:#fff}
+    h2{font-size:28px;letter-spacing:-.01em}
+    .sub{margin-top:8px;color:#57534E;font-size:15px;max-width:640px}
+    .grid3{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .grid4{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+    .card{padding:22px;border-radius:16px;background:#FAF9F7;border:1px solid #E7E5E4}
+    .card.w{background:#fff}
+    .card h3{font-size:17px;margin-bottom:8px}
+    .card p{font-size:14px;color:#57534E}
+    .step{font-size:12px;font-weight:700;color:#4A1D4B;letter-spacing:.04em;display:block;margin-bottom:6px}
+    .tbl-wrap{margin-top:24px;border:1px solid #E7E5E4;border-radius:14px;overflow-x:auto;background:#fff}
+    table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}
+    th,td{padding:12px 16px;border-bottom:1px solid #E7E5E4}
+    th{background:#FAF9F7;color:#57534E;font-weight:600;font-size:13px}
+    tr:last-child td{border-bottom:none}
+    .cta{padding:40px;border-radius:24px;background:#4A1D4B;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+    .cta p{margin-top:8px;color:#E9D5FF;max-width:520px;font-size:15px}
+    .cta-btns{display:flex;flex-wrap:wrap;gap:12px}
+    .btn-white{background:#fff;color:#4A1D4B}.btn-ghost{background:transparent;border-color:rgba(255,255,255,.35);color:#fff}
+    footer{border-top:1px solid #E7E5E4;padding:28px 0;font-size:13px;color:#78716C}
+    .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+    #toast{position:fixed;bottom:20px;right:20px;background:#1E1B24;color:#fff;padding:10px 16px;border-radius:10px;font-size:13px;opacity:0;pointer-events:none;transition:opacity .2s}
+    @media(max-width:640px){.links a:not(.btn){display:none}.cta{padding:28px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#top" class="brand"><img src="./PlumBrief-Logo.png" alt="PlumBrief" /><span>PlumBrief</span></a>
+      <nav class="links">
+        <a href="#services">Services</a>
+        <a href="#creators">For Creators</a>
+        <a href="#samples">Work Samples</a>
+        <a href="#contact" class="btn btn-primary">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="tag">Research · Partnerships · Automation</div>
+        <h1>Structured creator research and direct brand partnerships.</h1>
+        <p class="lead">PlumBrief is an independent practice led by Leo, specializing in vetted YouTube and social creator sourcing, transparent paid sponsorship outreach, and lightweight market research workflows.</p>
+        <div class="actions">
+          <a href="#creators" class="btn btn-primary">How Creator Collaborations Work</a>
+          <a href="#samples" class="btn btn-outline">View Desensitized Samples</a>
+        </div>
+        <div class="verify">
+          <div class="verify-left">
+            <div class="check">✓</div>
+            <div>
+              <strong style="font-size:14px">Official Outreach Verification</strong>
+              <p style="font-size:13px;color:#57534E;margin-top:2px">All official partnership emails are sent exclusively from <span class="mono">@plumbrief.com</span>. We never ask creators to pay upfront fees or install unverified software.</p>
+            </div>
+          </div>
+          <button onclick="copyEmail()" type="button" class="btn btn-outline" style="font-size:13px">Copy leo@plumbrief.com</button>
+        </div>
+      </div>
+    </section>
+    <section id="services" class="band white">
+      <div class="wrap">
+        <h2>Services</h2>
+        <p class="sub">Focused, transparent execution built for brands, agencies, and creators who value clear briefs over mass outreach.</p>
+        <div class="grid3">
+          <div class="card"><h3>Creator Sourcing &amp; Vetting</h3><p>Targeted YouTube and Instagram creator discovery filtered by topic relevance, recent view consistency, audience fit, and verified business contact details.</p></div>
+          <div class="card"><h3>Brand Partnerships</h3><p>Direct one-to-one sponsorship outreach, rate collection, campaign brief alignment, and clear coordination between brands and independent creators.</p></div>
+          <div class="card"><h3>Market Research &amp; Automation</h3><p>Structured B2B lead lists, niche market mapping, and custom AI-assisted data workflows that turn web research into clean, ready-to-use spreadsheets.</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="creators" class="band">
+      <div class="wrap">
+        <h2>For Creators</h2>
+        <p class="sub">Received an email from <span class="mono">leo@plumbrief.com</span>? Here is exactly how our paid collaboration process works.</p>
+        <div class="grid4">
+          <div class="card w"><span class="step">STEP 1</span><h3>Targeted Outreach</h3><p>We reach out only when a brand's product genuinely fits your recent videos and audience.</p></div>
+          <div class="card w"><span class="step">STEP 2</span><h3>Brief &amp; Rate Check</h3><p>Once interested, we share the written campaign brief, deliverables, and ask for your standard rate.</p></div>
+          <div class="card w"><span class="step">STEP 3</span><h3>Brand Confirmation</h3><p>We submit your channel and quote to the sponsoring brand or partner agency for direct approval.</p></div>
+          <div class="card w"><span class="step">STEP 4</span><h3>Clear Delivery</h3><p>All creative terms, timelines, and payment milestones are confirmed in writing before filming.</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="samples" class="band white">
+      <div class="wrap">
+        <h2>Desensitized Work Samples</h2>
+        <p class="sub">Illustrative structure of our deliverables. Client names and private creator contacts are omitted for confidentiality.</p>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Content Niche</th><th>Audience Region</th><th>Recent Activity Check</th><th>Outreach Fit Notes</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">CR-01</td><td>Career &amp; Productivity</td><td>United States</td><td>Active weekly uploads</td><td>High alignment with workflow software tools</td></tr>
+              <tr><td class="mono">CR-02</td><td>Accounting &amp; Finance</td><td>United States</td><td>Consistent long-form videos</td><td>Strong educational authority, verified business email</td></tr>
+              <tr><td class="mono">CR-03</td><td>Tech &amp; Creator Gear</td><td>North America / UK</td><td>Recent sponsor integrations</td><td>Clear mid-roll integration style, responsive channel</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="band">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <h2>Get in touch</h2>
+            <p>For creator partnership inquiries, B2B creator sourcing lists, or market research collaborations, email Leo directly.</p>
+          </div>
+          <div class="cta-btns">
+            <a href="mailto:leo@plumbrief.com" class="btn btn-white">Email leo@plumbrief.com</a>
+            <button onclick="copyEmail()" type="button" class="btn btn-ghost">Copy Address</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span><strong>PlumBrief</strong> · Research · Partnerships · Automation</span>
+      <a href="mailto:leo@plumbrief.com" style="text-decoration:underline">leo@plumbrief.com</a>
+    </div>
+  </footer>
+  <div id="toast">Copied leo@plumbrief.com</div>
+  <script>function copyEmail(){if(navigator.clipboard){navigator.clipboard.writeText('leo@plumbrief.com');}var t=document.getElementById('toast');t.style.opacity='1';setTimeout(function(){t.style.opacity='0'},2000);}</script>
+</body>
+</html>
